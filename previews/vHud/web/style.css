@@ -1,0 +1,63 @@
+/* v1.2.2 — Compact Dark Minimal HUD, consistent icon rhythm and integrated speedometer. */
+:root{--vhud-blue:#258bff;--vhud-health:#fc5373;--vhud-armour:#77b9ff;--vhud-panel:rgba(13,17,25,.94);--vhud-ink:#f5f7fb;--vhud-secondary:#a6b2c4}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;background:transparent!important;overflow:hidden;color:var(--vhud-ink);font-family:Inter,Segoe UI,Arial,sans-serif}
+.hud{position:fixed;left:305px;bottom:38px;max-width:min(600px,calc(100vw - 310px));min-width:0;pointer-events:none;user-select:none;text-shadow:0 1px 4px #0008;font-variant-numeric:tabular-nums}
+.hud[hidden],.car[hidden],.badge[hidden],.odo[hidden]{display:none!important}
+.hud-top,.hud-row,.car-stats{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.hud-top{margin-bottom:5px}
+.badge,.street,.car-name,.car-stats{background:var(--vhud-panel);border-radius:8px;box-shadow:0 5px 15px #0003;backdrop-filter:blur(8px)}
+.badge{height:30px;padding:0 9px;display:inline-flex;align-items:center;gap:7px;font-size:12px;white-space:nowrap}
+.badge .symbol{font-size:13px;min-width:14px;line-height:1;text-align:center}
+.health .symbol{color:var(--vhud-health)}.armour .symbol{color:var(--vhud-armour)}
+.meter{width:42px;height:4px;background:#ffffff26;border-radius:8px;overflow:hidden;display:block}
+.meter i{display:block;background:var(--vhud-health);height:100%;width:100%;border-radius:inherit;transition:width .18s linear}
+.armour .meter i{background:var(--vhud-armour)}
+.number{display:none;min-width:19px;font-weight:800;font-size:13px}
+.numeric .number{display:block}.numeric .meter,.numeric .symbol{display:none}
+.hud.numeric .health .number{color:var(--vhud-health)}.hud.numeric .armour .number{color:var(--vhud-armour)}
+.money{background:rgba(22,87,55,.95);color:#c1ffd5}.money .fa-solid{font-size:12px;color:#c1ffd5}.money strong{font-size:12px;color:#fff}
+.street{display:inline-flex;align-items:center;gap:7px;min-height:29px;padding:4px 9px;max-width:410px;font-size:12px;font-weight:650}
+.street>span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.direction{min-width:24px;padding:3px 4px;border-radius:5px;background:#258bff24;color:#8bbcff;text-align:center;font-weight:850;font-size:11px}
+.car{margin-top:5px;display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.car-name{display:inline-flex;align-items:center;gap:7px;height:27px;padding:0 10px;font-size:11.5px;font-weight:750;max-width:330px}
+.car-name span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.car-name .fa-car-side{color:#86baff;font-size:12px;flex:none;width:15px;text-align:center}
+.car-stats{display:flex;flex-wrap:nowrap;align-items:center;gap:0;min-height:47px;padding:5px 7px;font-size:11px;max-width:min(100%,600px)}
+.car-stats>span{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:0 9px;white-space:nowrap;flex:none}
+.car-stats>span+span{border-left:1px solid rgba(255,255,255,.09)}
+.car-stats>span:first-child{padding-left:5px}.car-stats>span:last-child{padding-right:5px}
+.car-stats .fa-solid{font-size:12px;min-width:13px;line-height:1;text-align:center;flex:none}
+.fuel{color:#f2bd63}.lights{color:#aab4c5}.lights.active{color:#83da9d}.lights.high{color:#8ebeff}
+.lock{color:#83da9d}.lock.active{color:#fc7385}.odo{color:#adb8cb;font-size:10.5px}.odo .fa-road{color:#91a9c9}
+.speed{gap:8px!important;color:#fff;padding:0 11px!important;min-width:105px;justify-content:flex-start!important}
+.speed .speed-icon{color:#89bfff;font-size:13px;min-width:15px}
+.speed-readout{display:flex;flex-direction:column;gap:5px;min-width:67px}
+.speed-display{display:flex;align-items:baseline;gap:4px;line-height:1}
+.speed strong{font-size:23px;font-weight:850;letter-spacing:-1px;line-height:1}
+.speed small{font-size:9px;font-weight:750;letter-spacing:.2px;color:#a6b2c4}
+.speed-track{height:3px;width:100%;background:#354156;border-radius:10px;overflow:hidden}
+.speed-track>i{display:block;height:100%;width:0%;border-radius:inherit;background:linear-gradient(90deg,#258bff,#7cc5ff);transition:width .14s linear}
+@media(max-width:900px){.hud{transform:scale(.86);transform-origin:bottom left;max-width:calc((100vw - 40px)/.86);left:20px!important}}
+@media(max-width:550px){.hud{transform:scale(.74);max-width:calc((100vw - 24px)/.74);left:12px!important}.car-stats>span{padding:0 6px}.speed{min-width:90px}}
+
+/* Replays only when HUD becomes visible, not on each data tick. */
+.hud:not([hidden]){animation:vhudFadeIn .65s ease-out both}
+@keyframes vhudFadeIn{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.hud:not([hidden]){animation:none}}
+
+/* Bottom-center server branding, synchronized with gameplay HUD visibility. */
+.server-brand{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);font-family:Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.2;white-space:nowrap;color:#fff;text-shadow:0 1px 3px #000,0 0 5px #0009;pointer-events:none;user-select:none;background:none;z-index:5}
+.server-brand .brand-version{color:#e9b949}
+.server-brand[hidden]{display:none!important}
+.server-brand:not([hidden]){animation:vhudFadeIn .65s ease-out both}
+@media(prefers-reduced-motion:reduce){.server-brand:not([hidden]){animation:none}}
+
+.hud-needs{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-bottom:5px}
+.hunger{--need:#f3a34b}.thirst{--need:#65b8ff}.stamina{--need:#f7df8a}
+.hud-needs .symbol{width:14px;height:14px;color:var(--need);flex:none}
+.hud-needs .meter i{background:var(--need)}.hud-needs .number{color:var(--need)}
+.hud-needs .unavailable{opacity:.55}
+.seatbelt{display:inline-flex;align-items:center;justify-content:center;color:#fc7385;border-left:1px solid #ffffff20;padding-left:7px;flex:none}
+.seatbelt svg{width:15px;height:15px}.seatbelt.active{color:#83da9d}.seatbelt[hidden]{display:none!important}

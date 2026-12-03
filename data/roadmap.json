@@ -1,0 +1,1606 @@
+{
+  "phases": [
+    {
+      "id": "00",
+      "name": "Gamebase & Framework",
+      "sort": 0
+    },
+    {
+      "id": "01",
+      "name": "Character & Essential Gameplay",
+      "sort": 1
+    },
+    {
+      "id": "02",
+      "name": "Economy & Banking",
+      "sort": 2
+    },
+    {
+      "id": "03",
+      "name": "Vehicle & Transportation",
+      "sort": 3
+    },
+    {
+      "id": "04",
+      "name": "Civilian Jobs",
+      "sort": 4
+    },
+    {
+      "id": "05",
+      "name": "Business & Supply Chain",
+      "sort": 5
+    },
+    {
+      "id": "06",
+      "name": "Faction & Government",
+      "sort": 6
+    },
+    {
+      "id": "07",
+      "name": "Crime & Underground",
+      "sort": 7
+    },
+    {
+      "id": "08",
+      "name": "Housing & Property",
+      "sort": 8
+    },
+    {
+      "id": "09",
+      "name": "Social & Communication",
+      "sort": 9
+    },
+    {
+      "id": "10",
+      "name": "Administration & Security",
+      "sort": 10
+    },
+    {
+      "id": "11",
+      "name": "Testing & Official Release",
+      "sort": 11
+    }
+  ],
+  "tasks": [
+    {
+      "id": "00-0",
+      "phase_id": "00",
+      "title": "Gamebase",
+      "status": "completed",
+      "brief": "",
+      "sort": 0,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "00-1",
+      "phase_id": "00",
+      "title": "vFramework Core",
+      "status": "completed",
+      "brief": "",
+      "sort": 1,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "00-2",
+      "phase_id": "00",
+      "title": "vLib – Client / Server / Shared API",
+      "status": "completed",
+      "brief": "",
+      "sort": 2,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "00-3",
+      "phase_id": "00",
+      "title": "Database Foundation",
+      "status": "completed",
+      "brief": "",
+      "sort": 3,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "00-4",
+      "phase_id": "00",
+      "title": "Resource Architecture",
+      "status": "completed",
+      "brief": "",
+      "sort": 4,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "01-0",
+      "phase_id": "01",
+      "title": "Character Creation & Selection",
+      "status": "planned",
+      "brief": "",
+      "sort": 0,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "01-1",
+      "phase_id": "01",
+      "title": "Character Appearance & Clothing",
+      "status": "planned",
+      "brief": "",
+      "sort": 1,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "01-2",
+      "phase_id": "01",
+      "title": "Spawn Selection",
+      "status": "planned",
+      "brief": "",
+      "sort": 2,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "01-3",
+      "phase_id": "01",
+      "title": "Identity / Character Information",
+      "status": "planned",
+      "brief": "",
+      "sort": 3,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "01-4",
+      "phase_id": "01",
+      "title": "Inventory & Item Management",
+      "status": "planned",
+      "brief": "",
+      "sort": 4,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "01-5",
+      "phase_id": "01",
+      "title": "Hunger / Thirst / Stamina",
+      "status": "planned",
+      "brief": "",
+      "sort": 5,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "01-6",
+      "phase_id": "01",
+      "title": "HUD & Player Status",
+      "status": "planned",
+      "brief": "",
+      "sort": 6,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "01-7",
+      "phase_id": "01",
+      "title": "Chatbox & Roleplay Commands",
+      "status": "planned",
+      "brief": "",
+      "sort": 7,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "01-8",
+      "phase_id": "01",
+      "title": "Target & Interaction System",
+      "status": "planned",
+      "brief": "",
+      "sort": 8,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "01-9",
+      "phase_id": "01",
+      "title": "Progress Bar & Notifications",
+      "status": "planned",
+      "brief": "",
+      "sort": 9,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "01-10",
+      "phase_id": "01",
+      "title": "Animation / Emote System",
+      "status": "planned",
+      "brief": "",
+      "sort": 10,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "01-11",
+      "phase_id": "01",
+      "title": "Death / Injury / Respawn",
+      "status": "planned",
+      "brief": "",
+      "sort": 11,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "01-12",
+      "phase_id": "01",
+      "title": "Player Settings",
+      "status": "planned",
+      "brief": "",
+      "sort": 12,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "01-13",
+      "phase_id": "01",
+      "title": "Tutorial & New Player Experience",
+      "status": "planned",
+      "brief": "",
+      "sort": 13,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "02-0",
+      "phase_id": "02",
+      "title": "Cash & Bank Accounts",
+      "status": "planned",
+      "brief": "",
+      "sort": 0,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "02-1",
+      "phase_id": "02",
+      "title": "Banking / ATM",
+      "status": "planned",
+      "brief": "",
+      "sort": 1,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "02-2",
+      "phase_id": "02",
+      "title": "Money Transfer",
+      "status": "planned",
+      "brief": "",
+      "sort": 2,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "02-3",
+      "phase_id": "02",
+      "title": "Transaction History",
+      "status": "planned",
+      "brief": "",
+      "sort": 3,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "02-4",
+      "phase_id": "02",
+      "title": "Billing & Invoice",
+      "status": "planned",
+      "brief": "",
+      "sort": 4,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "02-5",
+      "phase_id": "02",
+      "title": "Payday System",
+      "status": "planned",
+      "brief": "",
+      "sort": 5,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "02-6",
+      "phase_id": "02",
+      "title": "Tax & Government Treasury",
+      "status": "planned",
+      "brief": "",
+      "sort": 6,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "02-7",
+      "phase_id": "02",
+      "title": "Item Pricing System",
+      "status": "planned",
+      "brief": "",
+      "sort": 7,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "02-8",
+      "phase_id": "02",
+      "title": "Economy Monitoring",
+      "status": "planned",
+      "brief": "",
+      "sort": 8,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "02-9",
+      "phase_id": "02",
+      "title": "Transaction Security & Anti-Dupe",
+      "status": "planned",
+      "brief": "",
+      "sort": 9,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "03-0",
+      "phase_id": "03",
+      "title": "Vehicle Ownership",
+      "status": "planned",
+      "brief": "",
+      "sort": 0,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "03-1",
+      "phase_id": "03",
+      "title": "Vehicle Dealership",
+      "status": "planned",
+      "brief": "",
+      "sort": 1,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "03-2",
+      "phase_id": "03",
+      "title": "Vehicle Garage",
+      "status": "planned",
+      "brief": "",
+      "sort": 2,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "03-3",
+      "phase_id": "03",
+      "title": "Vehicle Keys",
+      "status": "planned",
+      "brief": "",
+      "sort": 3,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "03-4",
+      "phase_id": "03",
+      "title": "Vehicle Lock System",
+      "status": "planned",
+      "brief": "",
+      "sort": 4,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "03-5",
+      "phase_id": "03",
+      "title": "Vehicle Fuel System",
+      "status": "planned",
+      "brief": "",
+      "sort": 5,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "03-6",
+      "phase_id": "03",
+      "title": "Vehicle Damage & Persistence",
+      "status": "planned",
+      "brief": "",
+      "sort": 6,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "03-7",
+      "phase_id": "03",
+      "title": "Vehicle Customization",
+      "status": "planned",
+      "brief": "",
+      "sort": 7,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "03-8",
+      "phase_id": "03",
+      "title": "Vehicle Repair",
+      "status": "planned",
+      "brief": "",
+      "sort": 8,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "03-9",
+      "phase_id": "03",
+      "title": "Vehicle Mileage",
+      "status": "planned",
+      "brief": "",
+      "sort": 9,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "03-10",
+      "phase_id": "03",
+      "title": "Vehicle Insurance",
+      "status": "planned",
+      "brief": "",
+      "sort": 10,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "03-11",
+      "phase_id": "03",
+      "title": "Impound System",
+      "status": "planned",
+      "brief": "",
+      "sort": 11,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "03-12",
+      "phase_id": "03",
+      "title": "Vehicle Registration & License Plate",
+      "status": "planned",
+      "brief": "",
+      "sort": 12,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "03-13",
+      "phase_id": "03",
+      "title": "Public Transportation",
+      "status": "planned",
+      "brief": "",
+      "sort": 13,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-0",
+      "phase_id": "04",
+      "title": "Job Center",
+      "status": "planned",
+      "brief": "",
+      "sort": 0,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-1",
+      "phase_id": "04",
+      "title": "Job Level & Experience",
+      "status": "planned",
+      "brief": "",
+      "sort": 1,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-2",
+      "phase_id": "04",
+      "title": "Trucker System",
+      "status": "planned",
+      "brief": "",
+      "sort": 2,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-3",
+      "phase_id": "04",
+      "title": "Truck Crates – Vehicle Interaction",
+      "status": "planned",
+      "brief": "",
+      "sort": 3,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-4",
+      "phase_id": "04",
+      "title": "Delivery Driver",
+      "status": "planned",
+      "brief": "",
+      "sort": 4,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-5",
+      "phase_id": "04",
+      "title": "Taxi Driver",
+      "status": "planned",
+      "brief": "",
+      "sort": 5,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-6",
+      "phase_id": "04",
+      "title": "Garbage Collector",
+      "status": "planned",
+      "brief": "",
+      "sort": 6,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-7",
+      "phase_id": "04",
+      "title": "Construction Worker",
+      "status": "planned",
+      "brief": "",
+      "sort": 7,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-8",
+      "phase_id": "04",
+      "title": "Fishing",
+      "status": "planned",
+      "brief": "",
+      "sort": 8,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-9",
+      "phase_id": "04",
+      "title": "Mining",
+      "status": "planned",
+      "brief": "",
+      "sort": 9,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-10",
+      "phase_id": "04",
+      "title": "Lumberjack",
+      "status": "planned",
+      "brief": "",
+      "sort": 10,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-11",
+      "phase_id": "04",
+      "title": "Farmer",
+      "status": "planned",
+      "brief": "",
+      "sort": 11,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-12",
+      "phase_id": "04",
+      "title": "Bus Driver",
+      "status": "planned",
+      "brief": "",
+      "sort": 12,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-13",
+      "phase_id": "04",
+      "title": "Mechanic",
+      "status": "planned",
+      "brief": "",
+      "sort": 13,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "04-14",
+      "phase_id": "04",
+      "title": "Job Statistics & History",
+      "status": "planned",
+      "brief": "",
+      "sort": 14,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-0",
+      "phase_id": "05",
+      "title": "Business Ownership",
+      "status": "planned",
+      "brief": "",
+      "sort": 0,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-1",
+      "phase_id": "05",
+      "title": "Business Management Panel",
+      "status": "planned",
+      "brief": "",
+      "sort": 1,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-2",
+      "phase_id": "05",
+      "title": "Employee Management",
+      "status": "planned",
+      "brief": "",
+      "sort": 2,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-3",
+      "phase_id": "05",
+      "title": "Business Rank & Permissions",
+      "status": "planned",
+      "brief": "",
+      "sort": 3,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-4",
+      "phase_id": "05",
+      "title": "Business Budget",
+      "status": "planned",
+      "brief": "",
+      "sort": 4,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-5",
+      "phase_id": "05",
+      "title": "Stock & Warehouse Management",
+      "status": "planned",
+      "brief": "",
+      "sort": 5,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-6",
+      "phase_id": "05",
+      "title": "Supply & Order System",
+      "status": "planned",
+      "brief": "",
+      "sort": 6,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-7",
+      "phase_id": "05",
+      "title": "Trucker Integration",
+      "status": "planned",
+      "brief": "",
+      "sort": 7,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-8",
+      "phase_id": "05",
+      "title": "Shop / Convenience Store",
+      "status": "planned",
+      "brief": "",
+      "sort": 8,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-9",
+      "phase_id": "05",
+      "title": "Restaurant & Bar",
+      "status": "planned",
+      "brief": "",
+      "sort": 9,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-10",
+      "phase_id": "05",
+      "title": "Gas Station Business",
+      "status": "planned",
+      "brief": "",
+      "sort": 10,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-11",
+      "phase_id": "05",
+      "title": "Vehicle Dealership Business",
+      "status": "planned",
+      "brief": "",
+      "sort": 11,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-12",
+      "phase_id": "05",
+      "title": "Mechanic Business",
+      "status": "planned",
+      "brief": "",
+      "sort": 12,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-13",
+      "phase_id": "05",
+      "title": "Product Manufacturing",
+      "status": "planned",
+      "brief": "",
+      "sort": 13,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-14",
+      "phase_id": "05",
+      "title": "Point of Sale / Cash Register",
+      "status": "planned",
+      "brief": "",
+      "sort": 14,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "05-15",
+      "phase_id": "05",
+      "title": "Business Transaction Logs",
+      "status": "planned",
+      "brief": "",
+      "sort": 15,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-0",
+      "phase_id": "06",
+      "title": "Faction Core & Management Panel",
+      "status": "planned",
+      "brief": "",
+      "sort": 0,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-1",
+      "phase_id": "06",
+      "title": "Faction Rank / Division / Permissions",
+      "status": "planned",
+      "brief": "",
+      "sort": 1,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-2",
+      "phase_id": "06",
+      "title": "Faction Garage",
+      "status": "planned",
+      "brief": "",
+      "sort": 2,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-3",
+      "phase_id": "06",
+      "title": "Faction Locker",
+      "status": "planned",
+      "brief": "",
+      "sort": 3,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-4",
+      "phase_id": "06",
+      "title": "Faction Budget & Payday",
+      "status": "planned",
+      "brief": "",
+      "sort": 4,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-5",
+      "phase_id": "06",
+      "title": "Police Department",
+      "status": "planned",
+      "brief": "",
+      "sort": 5,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-6",
+      "phase_id": "06",
+      "title": "Emergency Medical Services",
+      "status": "planned",
+      "brief": "",
+      "sort": 6,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-7",
+      "phase_id": "06",
+      "title": "Department of Justice",
+      "status": "planned",
+      "brief": "",
+      "sort": 7,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-8",
+      "phase_id": "06",
+      "title": "Government / City Hall",
+      "status": "planned",
+      "brief": "",
+      "sort": 8,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-9",
+      "phase_id": "06",
+      "title": "Department of Transportation",
+      "status": "planned",
+      "brief": "",
+      "sort": 9,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-10",
+      "phase_id": "06",
+      "title": "Mobile Data Terminal – MDT",
+      "status": "planned",
+      "brief": "",
+      "sort": 10,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-11",
+      "phase_id": "06",
+      "title": "Dispatch System",
+      "status": "planned",
+      "brief": "",
+      "sort": 11,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-12",
+      "phase_id": "06",
+      "title": "Emergency Calls – 911",
+      "status": "planned",
+      "brief": "",
+      "sort": 12,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-13",
+      "phase_id": "06",
+      "title": "Evidence Management",
+      "status": "planned",
+      "brief": "",
+      "sort": 13,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-14",
+      "phase_id": "06",
+      "title": "Arrest & Detention",
+      "status": "planned",
+      "brief": "",
+      "sort": 14,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-15",
+      "phase_id": "06",
+      "title": "Prison System",
+      "status": "planned",
+      "brief": "",
+      "sort": 15,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-16",
+      "phase_id": "06",
+      "title": "Court & Legal System",
+      "status": "planned",
+      "brief": "",
+      "sort": 16,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "06-17",
+      "phase_id": "06",
+      "title": "Weapon & Driving Licenses",
+      "status": "planned",
+      "brief": "",
+      "sort": 17,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "07-0",
+      "phase_id": "07",
+      "title": "Illegal Faction / Gang System",
+      "status": "planned",
+      "brief": "",
+      "sort": 0,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "07-1",
+      "phase_id": "07",
+      "title": "Gang Territory",
+      "status": "planned",
+      "brief": "",
+      "sort": 1,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "07-2",
+      "phase_id": "07",
+      "title": "Black Market",
+      "status": "planned",
+      "brief": "",
+      "sort": 2,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "07-3",
+      "phase_id": "07",
+      "title": "Illegal Crafting",
+      "status": "planned",
+      "brief": "",
+      "sort": 3,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "07-4",
+      "phase_id": "07",
+      "title": "Contraband Supply Chain",
+      "status": "planned",
+      "brief": "",
+      "sort": 4,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "07-5",
+      "phase_id": "07",
+      "title": "Drug Gameplay",
+      "status": "planned",
+      "brief": "",
+      "sort": 5,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "07-6",
+      "phase_id": "07",
+      "title": "Store Robbery",
+      "status": "planned",
+      "brief": "",
+      "sort": 6,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "07-7",
+      "phase_id": "07",
+      "title": "House Robbery",
+      "status": "planned",
+      "brief": "",
+      "sort": 7,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "07-8",
+      "phase_id": "07",
+      "title": "Bank Robbery",
+      "status": "planned",
+      "brief": "",
+      "sort": 8,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "07-9",
+      "phase_id": "07",
+      "title": "Vehicle Theft",
+      "status": "planned",
+      "brief": "",
+      "sort": 9,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "07-10",
+      "phase_id": "07",
+      "title": "Vehicle Chop Shop",
+      "status": "planned",
+      "brief": "",
+      "sort": 10,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "07-11",
+      "phase_id": "07",
+      "title": "Money Laundering",
+      "status": "planned",
+      "brief": "",
+      "sort": 11,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "07-12",
+      "phase_id": "07",
+      "title": "Criminal Reputation",
+      "status": "planned",
+      "brief": "",
+      "sort": 12,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "07-13",
+      "phase_id": "07",
+      "title": "Police Investigation Integration",
+      "status": "planned",
+      "brief": "",
+      "sort": 13,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "08-0",
+      "phase_id": "08",
+      "title": "Property Ownership",
+      "status": "planned",
+      "brief": "",
+      "sort": 0,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "08-1",
+      "phase_id": "08",
+      "title": "Apartment System",
+      "status": "planned",
+      "brief": "",
+      "sort": 1,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "08-2",
+      "phase_id": "08",
+      "title": "House Rental",
+      "status": "planned",
+      "brief": "",
+      "sort": 2,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "08-3",
+      "phase_id": "08",
+      "title": "Property Keys & Permissions",
+      "status": "planned",
+      "brief": "",
+      "sort": 3,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "08-4",
+      "phase_id": "08",
+      "title": "Furniture Placement",
+      "status": "planned",
+      "brief": "",
+      "sort": 4,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "08-5",
+      "phase_id": "08",
+      "title": "Personal Stash",
+      "status": "planned",
+      "brief": "",
+      "sort": 5,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "08-6",
+      "phase_id": "08",
+      "title": "Wardrobe",
+      "status": "planned",
+      "brief": "",
+      "sort": 6,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "08-7",
+      "phase_id": "08",
+      "title": "Property Garage",
+      "status": "planned",
+      "brief": "",
+      "sort": 7,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "08-8",
+      "phase_id": "08",
+      "title": "Real Estate Business",
+      "status": "planned",
+      "brief": "",
+      "sort": 8,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "08-9",
+      "phase_id": "08",
+      "title": "Property Tax & Maintenance",
+      "status": "planned",
+      "brief": "",
+      "sort": 9,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "09-0",
+      "phase_id": "09",
+      "title": "Voice Chat",
+      "status": "planned",
+      "brief": "",
+      "sort": 0,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "09-1",
+      "phase_id": "09",
+      "title": "Radio Communication",
+      "status": "planned",
+      "brief": "",
+      "sort": 1,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "09-2",
+      "phase_id": "09",
+      "title": "Mobile Phone",
+      "status": "planned",
+      "brief": "",
+      "sort": 2,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "09-3",
+      "phase_id": "09",
+      "title": "Contacts & Messaging",
+      "status": "planned",
+      "brief": "",
+      "sort": 3,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "09-4",
+      "phase_id": "09",
+      "title": "Social Media",
+      "status": "planned",
+      "brief": "",
+      "sort": 4,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "09-5",
+      "phase_id": "09",
+      "title": "Advertisement System",
+      "status": "planned",
+      "brief": "",
+      "sort": 5,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "09-6",
+      "phase_id": "09",
+      "title": "News & Media System",
+      "status": "planned",
+      "brief": "",
+      "sort": 6,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "09-7",
+      "phase_id": "09",
+      "title": "Player Marketplace",
+      "status": "planned",
+      "brief": "",
+      "sort": 7,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "09-8",
+      "phase_id": "09",
+      "title": "Player-to-Player Trading",
+      "status": "planned",
+      "brief": "",
+      "sort": 8,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "09-9",
+      "phase_id": "09",
+      "title": "Identity Card Sharing",
+      "status": "planned",
+      "brief": "",
+      "sort": 9,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "09-10",
+      "phase_id": "09",
+      "title": "Interaction Menu",
+      "status": "planned",
+      "brief": "",
+      "sort": 10,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "09-11",
+      "phase_id": "09",
+      "title": "Event Management",
+      "status": "planned",
+      "brief": "",
+      "sort": 11,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "10-0",
+      "phase_id": "10",
+      "title": "Admin Management Panel",
+      "status": "planned",
+      "brief": "",
+      "sort": 0,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "10-1",
+      "phase_id": "10",
+      "title": "Player Management",
+      "status": "planned",
+      "brief": "",
+      "sort": 1,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "10-2",
+      "phase_id": "10",
+      "title": "Report & Ticket System",
+      "status": "planned",
+      "brief": "",
+      "sort": 2,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "10-3",
+      "phase_id": "10",
+      "title": "Warn / Kick / Ban",
+      "status": "planned",
+      "brief": "",
+      "sort": 3,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "10-4",
+      "phase_id": "10",
+      "title": "Spectate & Teleport",
+      "status": "planned",
+      "brief": "",
+      "sort": 4,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "10-5",
+      "phase_id": "10",
+      "title": "Permission Management",
+      "status": "planned",
+      "brief": "",
+      "sort": 5,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "10-6",
+      "phase_id": "10",
+      "title": "Server Activity Logs",
+      "status": "planned",
+      "brief": "",
+      "sort": 6,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "10-7",
+      "phase_id": "10",
+      "title": "Economy Audit Logs",
+      "status": "planned",
+      "brief": "",
+      "sort": 7,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "10-8",
+      "phase_id": "10",
+      "title": "Anti-Cheat Integration",
+      "status": "planned",
+      "brief": "",
+      "sort": 8,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "10-9",
+      "phase_id": "10",
+      "title": "Server-side Event Validation",
+      "status": "planned",
+      "brief": "",
+      "sort": 9,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "10-10",
+      "phase_id": "10",
+      "title": "Exploit & Anti-Dupe Protection",
+      "status": "planned",
+      "brief": "",
+      "sort": 10,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "10-11",
+      "phase_id": "10",
+      "title": "Performance Monitoring",
+      "status": "planned",
+      "brief": "",
+      "sort": 11,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "10-12",
+      "phase_id": "10",
+      "title": "Database Backup & Recovery",
+      "status": "planned",
+      "brief": "",
+      "sort": 12,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "10-13",
+      "phase_id": "10",
+      "title": "Developer Tools & Debugging",
+      "status": "planned",
+      "brief": "",
+      "sort": 13,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "11-0",
+      "phase_id": "11",
+      "title": "Internal Developer Testing",
+      "status": "planned",
+      "brief": "",
+      "sort": 0,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "11-1",
+      "phase_id": "11",
+      "title": "Integration Testing",
+      "status": "planned",
+      "brief": "",
+      "sort": 1,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "11-2",
+      "phase_id": "11",
+      "title": "Economy Balancing",
+      "status": "planned",
+      "brief": "",
+      "sort": 2,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "11-3",
+      "phase_id": "11",
+      "title": "UI/UX Consistency Review",
+      "status": "planned",
+      "brief": "",
+      "sort": 3,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "11-4",
+      "phase_id": "11",
+      "title": "Security Testing",
+      "status": "planned",
+      "brief": "",
+      "sort": 4,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "11-5",
+      "phase_id": "11",
+      "title": "Performance Optimization",
+      "status": "planned",
+      "brief": "",
+      "sort": 5,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "11-6",
+      "phase_id": "11",
+      "title": "Database Migration Testing",
+      "status": "planned",
+      "brief": "",
+      "sort": 6,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "11-7",
+      "phase_id": "11",
+      "title": "Closed Alpha",
+      "status": "planned",
+      "brief": "",
+      "sort": 7,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "11-8",
+      "phase_id": "11",
+      "title": "Closed Beta",
+      "status": "planned",
+      "brief": "",
+      "sort": 8,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "11-9",
+      "phase_id": "11",
+      "title": "Open Beta",
+      "status": "planned",
+      "brief": "",
+      "sort": 9,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "11-10",
+      "phase_id": "11",
+      "title": "Bug Fix & Stabilization",
+      "status": "planned",
+      "brief": "",
+      "sort": 10,
+      "revision": 1,
+      "updated_at": null
+    },
+    {
+      "id": "11-11",
+      "phase_id": "11",
+      "title": "Official Launch",
+      "status": "planned",
+      "brief": "",
+      "sort": 11,
+      "revision": 1,
+      "updated_at": null
+    }
+  ]
+}

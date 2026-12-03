@@ -1,0 +1,125 @@
+:root{--base:#11161f;--panel:#161d27;--sub:#242e3b;--blue:#258bff;--text:#ecf2fb;--muted:#92a2b7;font:13px 'Segoe UI',Arial,sans-serif;color:var(--text)}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:transparent!important;overflow:hidden}#root[hidden],#modal[hidden],#context[hidden],#expand[hidden]{display:none!important}#root{position:fixed;inset:0;background:transparent;display:flex;justify-content:flex-end;align-items:center;padding-right:clamp(16px,2.5vw,52px);pointer-events:none}.workspace{display:flex;gap:14px;align-items:flex-start;width:min(1190px,calc(100vw - 36px));min-height:470px;justify-content:flex-end;position:relative;pointer-events:auto}.panel{height:470px;min-width:0;flex:1;background:rgba(17,22,31,.95);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 18px 48px #0008;backdrop-filter:blur(12px)}header{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;min-height:58px;background:rgba(255,255,255,.025);border-bottom:1px solid #ffffff14}.title{display:flex;gap:10px;align-items:center;min-width:0}.title strong{display:block;max-width:290px;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;font-size:14px}.title small{display:block;margin-top:3px;font-size:9px;letter-spacing:.14em;color:#8499b9}.symbol{display:grid;place-items:center;width:33px;height:33px;border-radius:7px;background:#213147;color:#81c1ff;font-size:20px}.rightmeta{display:flex;align-items:center;gap:10px;color:#abb8ca;font-size:10px;white-space:nowrap}button{cursor:pointer;border:0;font:inherit;color:inherit}header button{width:28px;height:28px;border-radius:6px;background:#283444;font-size:19px;color:#aabbcc}.tools{display:flex;align-items:center;gap:9px;padding:10px 12px;border-bottom:1px solid #ffffff10}.filters{display:flex;gap:3px}.filters button{font-size:10px;border-radius:5px;background:#27313f;color:#a8b4c5;padding:7px 7px;min-width:30px}.filters button.selected{background:#184a7a;color:#a7d7ff}.tools input{flex:1;min-width:80px;width:80px;background:#242e3b;border:0;border-radius:5px;padding:9px 10px;color:white;outline:none;font-size:11px}.tools input:focus{box-shadow:0 0 0 1px var(--blue)}.slots{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-content:start;gap:6px;padding:12px}.slots::-webkit-scrollbar{width:5px}.slots::-webkit-scrollbar-thumb{background:#34495f;border-radius:8px}.slot{height:99px;position:relative;background:#242d3a;border-radius:5px;border:1px solid #ffffff08;text-align:left;padding:6px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}.slot:hover{background:#303e4e;border-color:#258bff99}.slot:disabled{opacity:.5}.slot .slotname{font-size:9px;font-weight:650;line-height:1.2;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.slot .slotname em{font-style:normal;color:#6d9ed2}.itemicon{display:grid;place-items:center;flex:1;font-size:29px;color:#c4d0df}.slotfooter{display:flex;justify-content:space-between;font-size:9px;color:#98a7ba}.empty{height:99px;border:1px dashed #ffffff0b;border-radius:5px;background:#ffffff03}.slots.dragover{outline:2px dashed #258bff80;outline-offset:-5px}footer{height:34px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 14px;border-top:1px solid #ffffff14;color:#8392ab;font-size:10px}#expand{position:absolute;left:0;top:0;z-index:3;pointer-events:auto;background:#192332;padding:13px;border-radius:8px;color:white;box-shadow:0 10px 30px #0009}#expand span:last-child{margin-left:14px;color:#78bbff}.workspace.collapsed #outside{display:none}.workspace.collapsed #player{flex:0 0 calc((100% - 14px)/2);margin-left:auto}#context{pointer-events:auto;position:fixed;z-index:5;min-width:190px;background:#1d2635;border:1px solid #435165;border-radius:7px;padding:5px;box-shadow:0 10px 35px #000a}#context button{display:block;background:none;text-align:left;padding:10px;width:100%;border-radius:5px;font-size:11px}#context button:hover{background:#2d3c50}#context button:disabled{opacity:.35;cursor:not-allowed}#modal{position:fixed;z-index:7;inset:0;display:grid;place-items:center;pointer-events:auto;background:#090d14a8}.modal{background:#1b2533;width:310px;border-radius:12px;padding:22px;box-shadow:0 20px 60px #000a}.modal strong{font-size:17px}.modal p{color:#9eb0c6;margin:10px 0 20px}.modal label{display:block;color:#abb9ca;font-size:11px}.modal input{display:block;width:100%;padding:10px;margin-top:7px;background:#29384a;border:1px solid #40546b;border-radius:6px;color:white}.actions{display:flex;justify-content:flex-end;gap:8px;margin-top:19px}.actions button{padding:9px 15px;border-radius:6px;background:#334153}.actions button:last-child{background:var(--blue)}#toast{position:fixed;z-index:8;bottom:14%;left:50%;transform:translateX(-50%);color:#e7f2ff;background:#223148;border-radius:8px;padding:10px 16px;display:none}#toast.show{display:block}@media(max-width:1100px){.slots{grid-template-columns:repeat(4,minmax(0,1fr))}.workspace{width:calc(100vw - 20px);gap:8px}.tools{flex-wrap:wrap}}@media(max-width:680px){.workspace{flex-direction:column;overflow:auto;max-height:94vh}.panel{width:100%;height:320px;flex:none}.slots{grid-template-columns:repeat(5,minmax(0,1fr))}}
+
+/* 1.1.3: Player panel is anchored right, including collapsed external inventory. */
+@media(max-width:1100px){.workspace.collapsed #player{flex-basis:calc((100% - 8px)/2)}}
+@media(max-width:680px){.workspace.collapsed #player{flex:0 0 auto;width:100%;margin-left:0}}
+
+/* v1.1.4: align the ENTIRE two-panel inventory against the right viewport edge. */
+@media(max-width:680px){#root{justify-content:center;padding-right:0}.workspace{width:calc(100vw - 20px)}}
+
+/* 1.1.5: collapsed external storage stays directly next to player's inventory. */
+.workspace.collapsed{width:min(690px,calc(100vw - 40px));gap:12px;min-height:470px;justify-content:flex-end}
+.workspace.collapsed #player{flex:0 0 calc(100% - 108px);margin-left:auto}
+.workspace.collapsed #expand{left:0;top:0;max-width:98px;font-size:11px}
+.workspace.collapsed #expand span:last-child{margin-left:4px}
+.slot.is-drop-target,.empty.is-drop-target{outline:2px solid #258bff;outline-offset:-2px;background:rgba(37,139,255,.14)}
+.drag-ghost{position:fixed;z-index:99;pointer-events:none;opacity:.92;min-width:95px;max-width:140px;padding:9px;background:#2a3b50;border:1px solid #258bff;border-radius:6px;box-shadow:0 8px 22px #0009;color:#fff;font-size:11px;transform:translate(10px,10px)}
+.slot.pointer-dragging{opacity:.35}
+#trunkQuick{position:absolute;top:calc(100% + 8px);left:0;right:auto;pointer-events:auto;display:flex;align-items:center;gap:6px;max-width:230px;min-height:36px;padding:8px 12px;background:rgba(24,35,50,.96);color:#c4dcfa;border:1px solid #ffffff14;border-radius:8px;font-size:11px;font-weight:650;box-shadow:0 8px 20px #0006}
+#trunkQuick[hidden]{display:none!important}
+@media(max-width:680px){.workspace.collapsed{width:calc(100vw - 20px)}.workspace.collapsed #player{width:calc(100% - 100px);flex:0 0 calc(100% - 100px)}}
+
+/* v1.1.7: small Trunk/Ground switch directly beneath the Ground tag. */
+.workspace.collapsed #trunkQuick{top:52px;left:0;max-width:110px;min-height:35px;padding:7px 9px;font-size:10px}
+#trunkQuick .tag-caret{color:#78bbff;margin-left:auto}
+#trunkQuick:hover{background:#26394e;color:white}
+#trunkQuickLabel{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:680px){#trunkQuick{top:auto;bottom:-44px;left:0}.workspace.collapsed #trunkQuick{top:52px;bottom:auto}}
+
+/* v1.1.8: actual item PNG images, with no remote font/image dependency. */
+.itemicon img{display:block;width:82%;height:67px;object-fit:contain;user-select:none;pointer-events:none;filter:drop-shadow(0 3px 4px #0005)}
+/* Ground/Trunk compact single-line tags: always one horizontal row. */
+.workspace.collapsed{width:min(810px,calc(100vw - 40px));gap:12px}
+.workspace.collapsed #player{flex:0 0 590px;max-width:calc(100% - 204px);margin-left:auto}
+.workspace.collapsed #expand{left:0;top:0;width:90px;max-width:none;min-height:38px;white-space:nowrap;padding:10px 8px;overflow:hidden;text-overflow:ellipsis;font-size:11px}
+.workspace.collapsed #trunkQuick{top:0;left:96px;bottom:auto;max-width:none;width:104px;min-height:38px;padding:10px 7px;white-space:nowrap;font-size:10px;gap:3px;overflow:hidden}
+.workspace.collapsed #trunkQuickLabel{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex:1}
+#trunkQuick .tag-caret{flex:none}
+.workspace.collapsed .active-tag{background:#20476d!important;color:#f3f8ff!important}
+@media(max-width:820px){.workspace.collapsed{width:calc(100vw - 20px)}.workspace.collapsed #player{flex:1;max-width:calc(100% - 204px);min-width:0}}
+/* Full vehicle plate, one line; keep the player inventory anchored right. */
+.workspace.collapsed{width:min(945px,calc(100vw - 40px))}
+.workspace.collapsed #player{flex:0 0 590px;max-width:calc(100% - 300px)}
+.workspace.collapsed #expand{width:98px}
+.workspace.collapsed #trunkQuick{left:104px;width:192px;max-width:none;white-space:nowrap}
+.workspace.collapsed #trunkQuickLabel{overflow:visible;text-overflow:clip;white-space:nowrap;flex:1}
+@media(max-width:980px){.workspace.collapsed{width:calc(100vw - 20px)}.workspace.collapsed #player{flex:1;max-width:calc(100% - 300px);min-width:0}}
+
+/* v1.1.9: reserve non-overlapping regions for item name, photo and weight. */
+.slot{isolation:isolate;overflow:hidden;gap:2px}
+.slot .slotname{position:relative;z-index:2;flex:0 0 auto;min-height:13px;max-height:24px;line-height:1.2;white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;text-overflow:ellipsis;overflow-wrap:anywhere}
+.slot .itemicon{position:relative;z-index:1;min-width:0;min-height:0;flex:1 1 auto;display:flex;align-items:center;justify-content:center;overflow:hidden;line-height:1}
+.slot .itemicon img{display:block;width:auto;height:auto;max-width:88%;max-height:100%;object-fit:contain;flex:0 1 auto;pointer-events:none;user-select:none;filter:drop-shadow(0 2px 3px #0005)}
+.slot .slotfooter{position:relative;z-index:2;flex:0 0 auto;min-height:11px;line-height:1.15}
+
+/* Equipped weapon badge: does not obscure the title or item artwork. */
+.slot .used-tag{position:absolute;right:4px;bottom:17px;z-index:3;font-size:8px;line-height:1.2;font-weight:800;letter-spacing:.05em;color:#baf6d8;background:#14613b;border-radius:3px;padding:2px 4px;pointer-events:none}
+
+/* v1.1.19 — Vertical external-inventory shortcuts, directly left of the Player panel. */
+.workspace.collapsed{
+  --shortcut-width:182px;
+  --shortcut-gap:12px;
+  width:min(784px,calc(100vw - 32px));
+  gap:var(--shortcut-gap);
+  justify-content:flex-end;
+  align-items:flex-start;
+}
+.workspace.collapsed #player{
+  flex:0 0 590px;
+  width:590px;
+  max-width:calc(100% - var(--shortcut-width) - var(--shortcut-gap));
+  min-width:0;
+  margin-left:auto;
+}
+.workspace.collapsed #expand,
+.workspace.collapsed #trunkQuick{
+  position:absolute;
+  left:0;
+  right:auto;
+  bottom:auto;
+  width:var(--shortcut-width);
+  max-width:var(--shortcut-width);
+  height:39px;
+  min-height:39px;
+  padding:0 12px;
+  border:0;
+  border-radius:8px;
+  font-size:11px;
+  line-height:1;
+  text-align:left;
+  box-sizing:border-box;
+  display:flex;
+  align-items:center;
+  gap:7px;
+  white-space:nowrap;
+  overflow:hidden;
+}
+.workspace.collapsed #expand{top:0}
+.workspace.collapsed #trunkQuick{top:45px}
+.workspace.collapsed #expand #expandLabel,
+.workspace.collapsed #trunkQuick #trunkQuickLabel{
+  display:inline-block;
+  flex:1;
+  min-width:0;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+.workspace.collapsed #expand span:last-child,
+.workspace.collapsed #trunkQuick .tag-caret{margin-left:auto;flex:none}
+/* The actual open panel owns the external inventory; shortcuts only show collapsed. */
+.workspace:not(.collapsed) #trunkQuick,
+.workspace:not(.collapsed) #expand{display:none!important}
+#trunkQuick[hidden],#expand[hidden]{display:none!important}
+@media(max-width:850px){
+  .workspace.collapsed{width:calc(100vw - 24px);--shortcut-width:152px;--shortcut-gap:8px}
+  .workspace.collapsed #player{flex:1 1 auto;width:auto;max-width:calc(100% - var(--shortcut-width) - var(--shortcut-gap))}
+}
+
+/* Item change notifications: always available, independent of inventory UI. */
+#itemNotices{position:fixed;left:50%;top:74%;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);display:flex;flex-direction:column;align-items:center;gap:7px;pointer-events:none;z-index:120}
+.item-delta{display:flex;align-items:center;gap:10px;max-width:100%;padding:7px 12px 7px 7px;background:rgba(16,20,27,.88);border:1px solid rgba(255,255,255,.13);border-radius:7px;color:#f4f6f9;box-shadow:0 4px 14px #0004;animation:delta-in .25s ease both;font-size:13px;line-height:1.4}
+.delta-icon{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;background:#ffffff0b;border-radius:5px;font-size:24px;color:#b9c6d6}.delta-icon img{width:32px;height:32px;object-fit:contain}.delta-text{min-width:0;overflow-wrap:anywhere}.delta-sign{margin-left:6px;font-size:14px;font-weight:750;white-space:nowrap;font-variant-numeric:tabular-nums}.gain .delta-sign{color:#75dca2}.loss .delta-sign{color:#ff8585}.item-delta.leaving{animation:delta-out .25s ease both}@keyframes delta-in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}@keyframes delta-out{to{opacity:0;transform:translateY(-4px)}}
+
+/* Wait for the authoritative move result; do not disable Escape or scrolling. */
+#root.move-pending .slot,#root.move-pending .empty{cursor:wait}
